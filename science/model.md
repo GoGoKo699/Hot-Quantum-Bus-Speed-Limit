@@ -54,7 +54,7 @@ Let $`T_*`$ be the infimum time for joint error at most $`\epsilon`$. Uniformly 
 gT_*=\Theta\!\left(\sqrt{m\log(1/\epsilon)}\right).
 ```
 
-Logs are natural. The constants are absolute. The following bounds also specify how the two sides of the argument meet.
+Logs are natural. The constants are absolute. The two bounds differ in what they require of the output.
 
 | Bound | Task | Reason |
 | --- | --- | --- |
