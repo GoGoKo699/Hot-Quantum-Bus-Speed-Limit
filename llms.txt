@@ -1,0 +1,22 @@
+# Hot quantum bus speed limit
+
+Two qubits exchange excitations through a lossless oscillator. The dominant Rabi rate grows with occupancy. The residual interaction that can entangle the qubits shrinks. Gate accuracy is half trace distance with an inert reference and joint return unless a reduced test is explicitly requested.
+
+## Find a result
+
+- [Overview](README.md) — principal law, energy promises and reproduction commands.
+- [Science guide](science/README.md) — dependency order for all proofs.
+- [What is being timed?](science/model.md) — Hamiltonian, ideal phase control, thermal preparation and real exchange target.
+- [Can simultaneous drives beat the bound?](science/converse.md) — fixed-charge isometry, product approximation, Bell-event probability.
+- [Why three sequences?](science/gate.md) — signed doublet rotations, odd and even sectors, dark state and cutoff.
+- [Where do the phases come from?](science/pulses.md) — mirrored nodes, bounded complex interpolation, polynomial completion and phase extraction.
+- [How does the tail matter?](science/tails.md) — known thermal state versus worst-case mean constraint, coherent inspection versus tracing out the mode.
+- [What does switching cost?](science/controls.md) — sufficient slope-limited shaping and calibration estimate. No matching slope-limited converse.
+- [What was known?](references/related_work.md) — transfer, parity control and imported theorems. See [BibTeX](references/sources.bib).
+
+## Study and verify
+
+- [Bridge](learning/bridge.md) and [milestones](learning/milestones.md) — start from one-spin resonant dynamics.
+- [Replay guide](verification/README.md) — fixed [pulse phases](verification/pulse_example.py) for total charge through four, plus [signed planes and budgets](verification/sector_checks.py).
+
+Do not transfer this time law to general driven oscillators. The proof uses the total excitation symmetry of exchange. The coherent mean-bound test is stronger than joint return of a specified independent number mixture.
