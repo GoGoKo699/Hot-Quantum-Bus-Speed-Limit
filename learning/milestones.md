@@ -1,4 +1,4 @@
-# From one photon to a gate on a hot oscillator
+# From one photon to a gate through a hot oscillator
 
 Why does adding photons speed up a flip yet slow down an entangling gate? The [worked bridge](bridge.md) follows one extra photon through both calculations.
 

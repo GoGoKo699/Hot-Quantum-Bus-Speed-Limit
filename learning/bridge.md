@@ -59,9 +59,11 @@ Driving A couples $`(a,b)`$ at rate $`g\sqrt2`$ and $`(c,d)`$ at rate $`g`$. Bâ€
 For the construction, suppose A can apply $`S_j=R(j\pi/2)`$ and B can apply $`P_j=R(\pi/4)`$ on odd doublets while fixing even ones. In this sector $`P`$ rotates $`(b,d)`$. Since $`Sb=-b`$ and $`Sd=-c`$, the complete calculation on one input reads
 
 ```math
-b \xrightarrow{S^\dagger} -b
-  \xrightarrow{P} -\frac{b+d}{\sqrt2}
-  \xrightarrow{S} \frac{b+c}{\sqrt2}.
+\begin{aligned}
+S^\dagger b &= -b,\\
+P S^\dagger b &= -\frac{b+d}{\sqrt2},\\
+S P S^\dagger b &= \frac{b+c}{\sqrt2}.
+\end{aligned}
 ```
 
 Replacing $`S_2=-I`$ by $`I`$ produces $`(b-c)/\sqrt2`$. The two answers have identical spin populations and zero mutual overlap. [M16â€“M18](milestones.md#m16) extend this sign check to every column and sector.
